@@ -1,0 +1,13 @@
+{
+  "name": "trakxr-babylon-samples",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs"
+  },
+  "dependencies": {
+    "@wavelaps/trakxr-sdk": "^0.1.2",
+    "babylonjs": "9.40.0",
+    "babylonjs-loaders": "9.40.0"
+  }
+}
